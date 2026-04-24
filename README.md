@@ -35,6 +35,11 @@ CompSurv is a professional survey compilation tool designed for Kenyan survey st
 - Session save/load functionality
 - Progress tracking
 
+## Screenshots
+![CompSurv 1](./assets/Compsurv_1.PNG)
+![CompSurv 2](./assets/Compsurv_2.PNG)
+
+
 ## Installation
 
 ### Prerequisites
