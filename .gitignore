@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/.cache/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Tooling
+.qodo/
+
+# Project-specific: local notes/process docs (do not publish)
+Instructions.md
+Process.md
+Sessions.md
+Summary.md
+Last instruct.txt
+IDE Guide.txt
+
+# Project-specific: runtime / generated artifacts
+projects/
+_tmp_lease/
+_tmp_lease.zip
+
+# Data / binary artifacts you don't want in Git
+*.pdf
+*.zip
+
+# Generated Excel outputs (keep your template workbooks in repo)
+test_survey_compilation.xlsx
+projects/**/*.xlsx
