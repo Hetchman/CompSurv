@@ -126,7 +126,6 @@ CompSurvQoder/
 ├── excel_generator.py         # Excel template generator
 ├── setup_compsurvey.py        # Setup and installation script
 ├── README.md                  # This file
-├── Instructions.md            # Original project requirements
 ├── Lease Renewal _ 209_1865.xlsx  # Reference Excel template
 └── Nairobi Block 41_67 Revised.xlsx  # Additional reference
 ```
